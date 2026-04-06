@@ -1,17 +1,8 @@
+import { ArrowRight, Globe, HdIcon, Mail, MapPin, Phone, Send } from 'lucide-react';
 import React from 'react';
+import { FaFacebook, FaInstagram, FaLinkedin, FaTwitter } from 'react-icons/fa6';
 import { Link } from 'react-router-dom';
-import { 
-  Globe, 
-  Mail, 
-  Phone, 
-  MapPin, 
-  Facebook, 
-  Twitter, 
-  Instagram, 
-  Linkedin, 
-  ArrowRight,
-  Send
-} from 'lucide-react';
+
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -56,8 +47,9 @@ const Footer = () => {
               Your trusted partner for global immigration. We turn your international dreams into reality with professional guidance and 98% success rate.
             </p>
             <div className="flex gap-4">
-              {[Facebook, Twitter, Instagram, Linkedin].map((Icon, idx) => (
-                <a key={idx} href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-all duration-300">
+              {[FaFacebook, FaTwitter, FaInstagram, FaLinkedin].map((Icon, idx) => (
+                <a key={idx} href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center 
+                justify-center hover:bg-blue-600 hover:text-white transition-all duration-300">
                   <Icon size={18} />
                 </a>
               ))}
